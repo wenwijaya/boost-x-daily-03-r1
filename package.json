@@ -1,0 +1,1 @@
+{"description":"make.fun bounty entry: Boost make.fun's newest posts on X (boost-x-daily-20261203-0800)","engines":{"node":">=22.18"},"license":"MIT","name":"boost-x-daily-03-r1","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
